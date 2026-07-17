@@ -1,0 +1,15 @@
+<div class="sensor-card" [class]="sensor().status" (click)="onCardClick()">
+  <div class="card-header">
+    <h3>{{ sensor().name }}</h3>
+    <span class="status-badge">{{ sensor().status | uppercase }}</span>
+  </div>
+  
+  <div class="card-body">
+    <span class="value">{{ sensor().value }}</span>
+    <span class="unit">{{ sensor().unit }}</span>
+  </div>
+  
+  <div class="card-footer">
+    <small>עודכן: {{ sensor().lastUpdated | date:'mediumTime' }}</small>
+  </div>
+</div>

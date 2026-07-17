@@ -1,0 +1,18 @@
+<div class="dashboard-container">
+  <header class="dashboard-header">
+    <h1>מערכת ניטור חיישנים חכמה בזמן אמת</h1>
+    <p>ארכיטקטורת אנגולר מבוססת סיגנלים ורכיבי קונטיינר</p>
+  </header>
+
+  <!-- שימוש בסינטקס ה-Control Flow המודרני של אנגולר לביצועים מקסימליים -->
+  <div class="sensors-grid">
+    @for (item of sensors(); track item.id) {
+      <app-sensor-card 
+        [sensor]="item"
+        (cardClick)="handleSensorClick($event)">
+      </app-sensor-card>
+    } @empty {
+      <p class="no-data">אין חיישנים זמינים כרגע במערכת...</p>
+    }
+  </div>
+</div>

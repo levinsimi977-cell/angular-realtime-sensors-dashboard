@@ -1,0 +1,28 @@
+.sensor-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+  border: 1px solid #e0e0e0;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.sensor-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 12px rgba(0,0,0,0.1);
+}
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.status-badge {
+  padding: 4px 8px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+}
+.warning .status-badge { background: #ffebee; color: #c62828; }
+.online .status-badge { background: #e8f5e9; color: #2e7d32; }
+.value { font-size: 36px; font-weight: bold; }
+.unit { font-size: 18px; color: #666; margin-left: 4px; }
